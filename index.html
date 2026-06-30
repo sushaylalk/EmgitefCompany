@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة امقيطيف | للحج والعمرة والسياحة الدينية</title>
+<meta name="description" content="شركة امقيطيف لخدمات الحج والعمرة والسياحة الدينية — التزام ودقة في المواعيد، نرعاكم بعون الله من التأشيرة حتى العودة بسلام.">
+
+<!-- خطوط عربية: Amiri لخط العناوين الزخرفي، Tajawal لخط النصوص الواضح -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root{
+    --navy-deep:#0A1A30;
+    --navy:#0F2A4A;
+    --navy-light:#1E3F66;
+    --gold:#C9A227;
+    --gold-light:#E8C766;
+    --gold-soft:#F3E3B3;
+    --cream:#FBF7EC;
+    --sand:#F1E7CF;
+    --text-dark:#0A1A30;
+    --bg-white:#FFFFFF;
+    --card-bg:#FBF7EC;
+    --border-light:rgba(201,162,39,.18);
+    --blue-contact:#1D4ED8;
+    --shadow-color:rgba(15,42,74,.35);
+  }
+
+  /* ===== الوضع الليلي (Dark Mode) ===== */
+  body.dark-mode {
+    --cream:#1a1a2e;
+    --sand:#2a2a3e;
+    --text-dark:#e8e8f0;
+    --bg-white:#16213e;
+    --card-bg:#1f2a4a;
+    --border-light:rgba(201,162,39,.3);
+    --shadow-color:rgba(0,0,0,.6);
+    --navy-deep:#0a0a1a;
+    --navy:#0f1a2e;
+    --navy-light:#1a2a4a;
+    --blue-contact:#6ba3ff;
+  }
+  body.dark-mode .navy-card { background:linear-gradient(160deg, #0f1a2e 0%, #0a0a1a 100%); }
+  body.dark-mode .bg-white { background-color:var(--bg-white); }
+  body.dark-mode .bg-\[var\(--cream\)\] { background-color:var(--cream); }
+  body.dark-mode .service-card { background-color:var(--card-bg); }
+  body.dark-mode .video-frame-wrap { box-shadow:0 25px 60px -25px rgba(0,0,0,.9); }
+  body.dark-mode .gold-divider-star::before { background:var(--cream); }
+  body.dark-mode .phone-link { background:rgba(255,255,255,0.1); color:#aacbff; }
+  body.dark-mode .phone-link:hover { background:var(--gold); color:#0a0a1a; }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Tajawal',sans-serif;
+    background:var(--cream);
+    color:var(--text-dark);
+    overflow-x:hidden;
+    transition: background-color 0.4s ease, color 0.3s ease;
+  }
+  .font-amiri{font-family:'Amiri',serif;}
+
+  /* أنماط زخرفية */
+  .islamic-pattern{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23C9A227' stroke-width='1' stroke-opacity='0.35'%3E%3Cpath d='M42 2 L52 22 L74 22 L58 38 L66 60 L42 48 L18 60 L26 38 L10 22 L32 22 Z'/%3E%3Ccircle cx='42' cy='42' r='40' stroke-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:84px 84px;
+  }
+  .pattern-faint{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%230F2A4A' stroke-width='0.6' stroke-opacity='0.08'%3E%3Cpath d='M30 2 L37 16 L52 16 L41 27 L46 42 L30 33 L14 42 L19 27 L8 16 L23 16 Z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:60px 60px;
+  }
+  body.dark-mode .pattern-faint{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23E8C766' stroke-width='0.6' stroke-opacity='0.06'%3E%3Cpath d='M30 2 L37 16 L52 16 L41 27 L46 42 L30 33 L14 42 L19 27 L8 16 L23 16 Z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .gold-divider{
+    height:2px;
+    background:linear-gradient(to left, transparent, var(--gold), transparent);
+  }
+  .gold-divider-star{position:relative;}
+  .gold-divider-star::before{
+    content:"✦";
+    position:absolute;
+    top:50%; left:50%;
+    transform:translate(-50%,-50%);
+    background:var(--cream);
+    color:var(--gold);
+    padding:0 16px;
+    font-size:14px;
+    transition: background 0.3s ease;
+  }
+
+  .navy-card{
+    background:linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+    transition: background 0.4s ease;
+  }
+
+  .gold-btn{
+    background:linear-gradient(135deg, var(--gold-light), var(--gold));
+    color:var(--navy-deep);
+    font-weight:700;
+    transition:transform .25s ease, box-shadow .25s ease;
+    box-shadow:0 8px 20px -8px rgba(201,162,39,.6);
+  }
+  .gold-btn:hover{transform:translateY(-2px); box-shadow:0 12px 28px -8px rgba(201,162,39,.75);}
+
+  .outline-btn{
+    border:1.5px solid var(--gold);
+    color:var(--gold-light);
+    transition:all .25s ease;
+  }
+  .outline-btn:hover{background:rgba(201,162,39,.12);}
+
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.is-visible{opacity:1; transform:translateY(0);}
+
+  .nav-link{position:relative;}
+  .nav-link::after{
+    content:"";
+    position:absolute; right:0; bottom:-6px;
+    width:0; height:2px;
+    background:var(--gold);
+    transition:width .25s ease;
+  }
+  .nav-link:hover::after{width:100%;}
+
+  .service-card{
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease, background 0.3s ease;
+    border:1px solid var(--border-light);
+    background:var(--card-bg);
+  }
+  .service-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px -20px var(--shadow-color);
+    border-color:var(--gold);
+  }
+
+  .icon-badge{
+    background:linear-gradient(160deg, var(--navy-light), var(--navy-deep));
+    box-shadow:inset 0 0 0 1.5px rgba(201,162,39,.45);
+    transition: background 0.4s ease;
+  }
+
+  .step-line{position:relative;}
+  .step-line::before{
+    content:"";
+    position:absolute; top:26px; right:26px;
+    width:1.5px; height:calc(100% - 10px);
+    background:repeating-linear-gradient(to bottom, var(--gold) 0 6px, transparent 6px 12px);
+  }
+  .step-line:last-child::before{display:none;}
+
+  .phone-link{
+    color:white;
+    font-weight:700;
+    background:rgba(255,255,255,0.15);
+    padding:2px 10px;
+    border-radius:6px;
+    transition:0.2s;
+  }
+  .phone-link:hover{
+    background:var(--gold);
+    color:var(--navy-deep);
+  }
+  body.dark-mode .phone-link{ background:rgba(255,255,255,0.1); color:#aacbff; }
+  body.dark-mode .phone-link:hover{ background:var(--gold); color:#0a0a1a; }
+
+  @keyframes twinkle{
+    0%,100%{opacity:.25;}
+    50%{opacity:.85;}
+  }
+  .star-dot{animation:twinkle 3.5s ease-in-out infinite;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  #mobileMenu{transition:max-height .35s ease;}
+
+  .video-frame-wrap{
+    border:3px solid var(--gold);
+    box-shadow:0 25px 60px -25px rgba(0,0,0,.6);
+  }
+
+  .badge-pill{
+    border:1px solid rgba(201,162,39,.5);
+    background:rgba(201,162,39,.08);
+  }
+
+  /* زر التبديل (الكرة المنزلقة) */
+  .toggle-switch {
+    position: relative;
+    width: 48px;
+    height: 26px;
+    background: #ccc;
+    border-radius: 13px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    flex-shrink: 0;
+    border: none;
+  }
+  .toggle-switch .slider {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 22px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  }
+  body.dark-mode .toggle-switch {
+    background: var(--gold);
+  }
+  body.dark-mode .toggle-switch .slider {
+    transform: translateX(-22px);
+    background: var(--navy-deep);
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ===================== الشريط العلوي (الناف بار) ===================== -->
+<header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="navy-card border-b border-[rgba(201,162,39,.25)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- الشعار -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <!-- ========================================================= -->
+          <!-- استبدل الرابط أدناه (logo-placeholder.png) برابط شعارك الفعلي -->
+          <!-- ========================================================= -->
+          <img src="123.jpg" alt="شعار شركة امقيطيف" class="h-14 w-auto">
+          <span class="leading-tight hidden sm:block">
+            <span class="block font-amiri text-2xl text-[var(--gold-light)] font-bold">شركة امقيطيف</span>
+            <span class="block text-[10px] tracking-[3px] text-white/70">للحج والعمرة والسياحة</span>
+          </span>
+        </a>
+
+        <!-- روابط سطح المكتب -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-white/90">
+          <a href="#home" class="nav-link flex items-center gap-2 hover:text-[var(--gold-light)]">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11.5L12 4l9 7.5M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
+            الرئيسية
+          </a>
+          <a href="#services" class="nav-link flex items-center gap-2 hover:text-[var(--gold-light)]">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.97 7.97 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a8.06 8.06 0 0 0-1.7-1L14.9 3h-3.8l-.4 2.9a8.06 8.06 0 0 0-1.7 1l-2.5-1-2 3.4L6.6 11a7.97 7.97 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1c.5.4 1.1.8 1.7 1l.4 2.9h3.8l.4-2.9c.6-.2 1.2-.6 1.7-1l2.5 1 2-3.4z"/></svg>
+            خدماتنا
+          </a>
+          <a href="#about" class="nav-link flex items-center gap-2 hover:text-[var(--gold-light)]">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+            نبذة عنا
+          </a>
+          <a href="#umrah" class="nav-link flex items-center gap-2 hover:text-[var(--gold-light)]">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M3 12h3M18 12h3M12 3v3M12 18v3"/></svg>
+            مناسك العمرة
+          </a>
+          <a href="#hajj" class="nav-link flex items-center gap-2 hover:text-[var(--gold-light)]">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 17H3z"/><path d="M12 9v6"/></svg>
+            مناسك الحج
+          </a>
+        </nav>
+
+        <!-- أزرار: تبديل الوضع + تواصل معنا -->
+        <div class="flex items-center gap-3">
+          <!-- زر تبديل الوضع الليلي/النهاري (الكرة المنزلقة) -->
+          <button id="themeToggle" class="toggle-switch" aria-label="تبديل الوضع الليلي والنهاري">
+            <span class="slider"></span>
+          </button>
+
+          <a href="#contact" class="hidden sm:inline-flex gold-btn rounded-full px-5 py-2.5 text-sm">تواصل معنا</a>
+          <button id="menuBtn" aria-label="فتح القائمة" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-[rgba(201,162,39,.4)] text-[var(--gold-light)]">
+            <svg id="menuIconOpen" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menuIconClose" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- قائمة الجوال -->
+    <!-- قائمة الجوال المعدلة (بدون إيموجي، بأيقونات SVG) -->
+<div id="mobileMenu" class="lg:hidden max-h-0 overflow-hidden">
+  <nav class="flex flex-col px-6 pb-5 gap-1 text-white/90 text-sm">
+    <a href="#home" class="mobile-link py-3 border-b border-white/10 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M3 11.5L12 4l9 7.5M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/>
+      </svg>
+      الرئيسية
+    </a>
+    <a href="#services" class="mobile-link py-3 border-b border-white/10 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 13a7.97 7.97 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a8.06 8.06 0 0 0-1.7-1L14.9 3h-3.8l-.4 2.9a8.06 8.06 0 0 0-1.7 1l-2.5-1-2 3.4L6.6 11a7.97 7.97 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1c.5.4 1.1.8 1.7 1l.4 2.9h3.8l.4-2.9c.6-.2 1.2-.6 1.7-1l2.5 1 2-3.4z"/>
+      </svg>
+      خدماتنا
+    </a>
+    <a href="#about" class="mobile-link py-3 border-b border-white/10 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 8h.01M11 12h1v5h1"/>
+      </svg>
+      نبذة عنا
+    </a>
+    <a href="#umrah" class="mobile-link py-3 border-b border-white/10 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="6" y="6" width="12" height="12" rx="1"/>
+        <path d="M3 12h3M18 12h3M12 3v3M12 18v3"/>
+      </svg>
+      مناسك العمرة
+    </a>
+    <a href="#hajj" class="mobile-link py-3 border-b border-white/10 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M12 3l9 17H3z"/>
+        <path d="M12 9v6"/>
+      </svg>
+      مناسك الحج
+    </a>
+    <a href="#contact" class="mobile-link py-3 flex items-center gap-3">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.95.36 1.88.68 2.78a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.83.55 2.78.68A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      تواصل معنا
+    </a>
+  </nav>
+</div>
+  </div>
+</header>
+
+<!-- ===================== قسم البداية (Hero) ===================== -->
+<section id="home" class="relative navy-card islamic-pattern min-h-screen flex items-center pt-28 pb-20 overflow-hidden">
+  <span class="star-dot absolute top-[18%] right-[12%] w-1.5 h-1.5 rounded-full bg-[var(--gold-light)]"></span>
+  <span class="star-dot absolute top-[32%] right-[28%] w-1 h-1 rounded-full bg-white" style="animation-delay:1s"></span>
+  <span class="star-dot absolute top-[60%] right-[8%] w-1 h-1 rounded-full bg-[var(--gold-light)]" style="animation-delay:2s"></span>
+  <span class="star-dot absolute top-[22%] left-[10%] w-1.5 h-1.5 rounded-full bg-white" style="animation-delay:1.5s"></span>
+  <span class="star-dot absolute top-[70%] left-[20%] w-1 h-1 rounded-full bg-[var(--gold-light)]" style="animation-delay:.5s"></span>
+
+  <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-14 items-center relative z-10">
+
+    <div class="reveal" data-reveal>
+      <span class="badge-pill inline-flex items-center gap-2 text-[var(--gold-light)] text-xs px-4 py-1.5 rounded-full mb-6 border-gold">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L14.2 8.6L21 9.3L15.8 13.6L17.5 20.3L12 16.6L6.5 20.3L8.2 13.6L3 9.3L9.8 8.6L12 2Z"/></svg>
+        خبرة موثوقة منذ عام 2019
+      </span>
+      <h1 class="font-amiri text-5xl sm:text-6xl font-bold text-white leading-[1.25] mb-4">
+        شركة <span class="text-[var(--gold-light)]">امقيطيف</span>
+      </h1>
+      <p class="text-xl text-[var(--gold-light)] font-amiri mb-6">التزام ـ دقة ـ في المواعيد</p>
+      <p class="text-white/90 text-lg leading-loose mb-10 max-w-xl">
+        نحن بعون الله نرعاكم في رحلتكم الإيمانية إلى بيت الله الحرام، نوفر لكم خدمة متكاملة بدءًا من التأشيرة وحتى العودة بسلام، تشمل تذاكر الطيران، الانتقالات، السكن، والمرشد السياحي، بباقات تناسب جميع المستويات.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="gold-btn rounded-full px-8 py-3.5 text-base">تواصل معنا الآن</a>
+        <a href="#services" class="outline-btn rounded-full px-8 py-3.5 text-base">تصفح خدماتنا</a>
+      </div>
+      <div class="flex flex-wrap gap-6 mt-12 text-white/80">
+        <div>
+          <p class="font-amiri text-3xl text-[var(--gold-light)] font-bold">2019</p>
+          <p class="text-xs opacity-75 mt-1">انطلاقتنا</p>
+        </div>
+        <div class="w-px bg-white/15"></div>
+        <div>
+          <p class="font-amiri text-3xl text-[var(--gold-light)] font-bold">٢</p>
+          <p class="text-xs opacity-75 mt-1">باقات: اقتصادية و VIP</p>
+        </div>
+        <div class="w-px bg-white/15"></div>
+        <div>
+          <p class="font-amiri text-3xl text-[var(--gold-light)] font-bold">+5</p>
+          <p class="text-xs opacity-75 mt-1">خدمات متكاملة</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal hidden lg:flex justify-center" data-reveal>
+      <div class="relative w-[380px] h-[440px]">
+        <div class="absolute inset-0 rounded-[40px] pattern-faint bg-white/5 border border-[rgba(201,162,39,.35)]"></div>
+        <svg viewBox="0 0 300 360" class="absolute inset-0 w-full h-full p-10">
+          <rect x="80" y="150" width="140" height="140" fill="none" stroke="#E8C766" stroke-width="2"/>
+          <rect x="80" y="150" width="140" height="36" fill="#E8C766" opacity="0.18"/>
+          <line x1="80" y1="186" x2="220" y2="186" stroke="#E8C766" stroke-width="1.4"/>
+          <rect x="138" y="220" width="24" height="40" fill="none" stroke="#E8C766" stroke-width="1.4"/>
+          <path d="M150 70a26 26 0 1 0 18 44 32 32 0 1 1-18-44z" fill="#E8C766" opacity="0.85"/>
+          <line x1="40" y1="310" x2="260" y2="310" stroke="#E8C766" stroke-width="1" opacity="0.4"/>
+          <line x1="60" y1="325" x2="240" y2="325" stroke="#E8C766" stroke-width="1" opacity="0.25"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-0 inset-x-0 gold-divider"></div>
+</section>
+
+<!-- ===================== نبذة عنا ===================== -->
+<section id="about" class="py-24 bg-[var(--cream)] pattern-faint">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold)] font-bold tracking-widest text-sm mb-3">من نحن</p>
+      <h2 class="font-amiri text-4xl font-bold text-[var(--navy-deep)]">نبذة عن شركة امقيطيف</h2>
+      <div class="gold-divider-star gold-divider w-28 mx-auto mt-5"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-14 items-center">
+      <div class="reveal" data-reveal>
+        <img src="123.jpg" alt="شعار شركة امقيطيف" class="h-20 w-auto mb-6">
+        <p class="text-lg leading-loose text-[var(--text-dark)]/85 mb-6">
+          تأسست <span class="font-bold text-[var(--navy-deep)]">شركة امقيطيف</span> عام 2019م لتكون رفيقًا موثوقًا لضيوف الرحمن في رحلتهم الإيمانية إلى الأراضي المقدسة. انطلقنا برؤية واضحة: أن تكون رحلة الحج والعمرة رحلة طمأنينة وراحة بال، بعيدة عن أي عناء أو تعقيد.
+        </p>
+        <p class="text-lg leading-loose text-[var(--text-dark)]/85 mb-8">
+          نولي اهتمامًا خاصًا بالدقة في تنظيم المواعيد، والالتزام بكل تفاصيل الرحلة، إيمانًا منا بأن خدمة حجاج بيت الله ومعتمريه أمانة في أعناقنا. نحن بعون الله نرعاكم، ونسأل الله أن يتقبل منكم ومنا صالح الأعمال.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <span class="badge-pill text-[var(--navy-deep)] border-[var(--gold)] text-sm px-4 py-2 rounded-full">#شركة_امقيطيف</span>
+          <span class="badge-pill text-[var(--navy-deep)] border-[var(--gold)] text-sm px-4 py-2 rounded-full">التزام</span>
+          <span class="badge-pill text-[var(--navy-deep)] border-[var(--gold)] text-sm px-4 py-2 rounded-full">دقة في المواعيد</span>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5 reveal" data-reveal>
+        <div class="navy-card rounded-2xl p-7 text-center">
+          <div class="w-14 h-14 rounded-full icon-badge flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <p class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-1">منذ 2019</p>
+          <p class="text-white/75 text-sm">خبرة متراكمة في خدمة الحجاج والمعتمرين</p>
+        </div>
+        <div class="navy-card rounded-2xl p-7 text-center">
+          <div class="w-14 h-14 rounded-full icon-badge flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <p class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-1">دقة والتزام</p>
+          <p class="text-white/75 text-sm">في كل موعد وكل تفصيل من رحلتكم</p>
+        </div>
+        <div class="navy-card rounded-2xl p-7 text-center">
+          <div class="w-14 h-14 rounded-full icon-badge flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.3"/></svg>
+          </div>
+          <p class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-1">رعاية كاملة</p>
+          <p class="text-white/75 text-sm">من التأشيرة حتى العودة بسلام بعون الله</p>
+        </div>
+        <div class="navy-card rounded-2xl p-7 text-center">
+          <div class="w-14 h-14 rounded-full icon-badge flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M4 21V8l8-5 8 5v13M9 21v-7h6v7"/></svg>
+          </div>
+          <p class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-1">باقتان</p>
+          <p class="text-white/75 text-sm">اقتصادية وVIP تناسب جميع المستويات</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== خدماتنا ===================== -->
+<section id="services" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold)] font-bold tracking-widest text-sm mb-3">خدماتنا</p>
+      <h2 class="font-amiri text-4xl font-bold text-[var(--navy-deep)]">خدمات متكاملة لرحلتكم المباركة</h2>
+      <div class="gold-divider-star gold-divider w-28 mx-auto mt-5"></div>
+      <p class="text-[var(--text-dark)]/70 max-w-2xl mx-auto mt-6 leading-loose">
+        من إصدار التأشيرة وحتى توديعكم، نتولى كل التفاصيل بدقة، لتعيشوا رحلة إيمانية خالية من الهموم.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 13h4"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">تأشيرات الحج والعمرة</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">إصدار التأشيرات بكل سهولة ويسر، ومتابعة إجراءاتها أولًا بأول حتى استلامها.</p>
+      </div>
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M3 13l8-2 7-8 2 2-8 7-2 8-2-2 1-5-4 1-2-2 5-2z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">تذاكر الطيران</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">حجز تذاكر الطيران على أفضل الخطوط الجوية، وبأنسب الأسعار والمواعيد لرحلتكم.</p>
+      </div>
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M20 12v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8M2 7h20v5H2zM12 7v14M12 7c-1.5 0-3-1-3-3s1.5-2 3-2 1 2 0 5zM12 7c1.5 0 3-1 3-3s-1.5-2-3-2-1 2 0 5z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">هدايا المعتمرين</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">هدايا تذكارية مميزة تُقدّم لضيوف الرحمن في ختام رحلتهم المباركة.</p>
+      </div>
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><rect x="3" y="9" width="18" height="9" rx="2"/><path d="M5 9l1.5-5h11L19 9M7 18v2M17 18v2"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">الانتقالات الداخلية</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">انتقالات مريحة وآمنة بين مكة المكرمة والمدينة المنورة وفق جدول منظم.</p>
+      </div>
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">سكن المدينة المنورة</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">حجز سكن قريب من الحرم النبوي الشريف، بمستويات تناسب مختلف الباقات.</p>
+      </div>
+
+      <div class="service-card reveal rounded-2xl p-8" data-reveal>
+        <div class="w-14 h-14 rounded-xl icon-badge flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-2">مرشد سياحي وديني</h3>
+        <p class="text-[var(--text-dark)]/70 leading-loose text-sm">مرشد متخصص يرافقكم طوال مدة الرحلة، لتسهيل أداء المناسك خطوة بخطوة.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== الباقات ===================== -->
+<section id="packages" class="py-24 navy-card islamic-pattern">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold-light)] font-bold tracking-widest text-sm mb-3">باقاتنا</p>
+      <h2 class="font-amiri text-4xl font-bold text-white">باقة تناسب كل مستوى</h2>
+      <div class="gold-divider w-28 mx-auto mt-5"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="reveal bg-[var(--navy-light)]/40 border border-[rgba(201,162,39,.3)] rounded-3xl p-9" data-reveal>
+        <h3 class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-2">الباقة الاقتصادية</h3>
+        <p class="text-white/80 mb-6 leading-loose">باقة مدروسة تجمع بين جودة الخدمة والسعر المناسب، دون التفريط بالراحة أو الالتزام بالمواعيد.</p>
+        <ul class="space-y-3 text-white/80 text-sm mb-8">
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> تأشيرة وتذكرة طيران</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> انتقالات مكة والمدينة</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> سكن اقتصادي بالمدينة المنورة</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> هدية تذكارية للمعتمر</li>
+        </ul>
+        <a href="#contact" class="outline-btn inline-block rounded-full px-7 py-3 text-sm">تواصلوا لمعرفة الأسعار</a>
+      </div>
+
+      <div class="reveal bg-gradient-to-b from-[var(--gold-soft)]/10 to-[var(--navy-light)]/40 border border-[var(--gold)] rounded-3xl p-9 relative" data-reveal>
+        <span class="absolute -top-3 right-9 badge-pill text-[var(--gold-light)] text-xs px-4 py-1 rounded-full bg-[var(--navy-deep)] border-gold">الأكثر تميزًا</span>
+        <h3 class="font-amiri text-2xl text-[var(--gold-light)] font-bold mb-2">باقة VIP</h3>
+        <p class="text-white/80 mb-6 leading-loose">رحلة متكاملة بمستوى راحة استثنائي وخدمة شخصية من أول لحظة وحتى العودة بسلام.</p>
+        <ul class="space-y-3 text-white/80 text-sm mb-8">
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> تأشيرة وتذكرة طيران بدرجة مريحة</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> انتقالات خاصة بين مكة والمدينة</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> سكن مميز قريب من الحرمين الشريفين</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> مرشد سياحي خاص طوال الرحلة</li>
+          <li class="flex items-center gap-3"><span class="text-[var(--gold-light)]">✦</span> هدايا تذكارية فاخرة</li>
+        </ul>
+        <a href="#contact" class="gold-btn inline-block rounded-full px-7 py-3 text-sm">تواصلوا لمعرفة الأسعار</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== مناسك العمرة (أيقونات معبرة جديدة) ===================== -->
+<section id="umrah" class="py-24 bg-[var(--cream)] pattern-faint">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold)] font-bold tracking-widest text-sm mb-3">دليلكم الروحاني</p>
+      <h2 class="font-amiri text-4xl font-bold text-[var(--navy-deep)]">مناسك العمرة</h2>
+      <div class="gold-divider-star gold-divider w-28 mx-auto mt-5"></div>
+    </div>
+
+    <div class="space-y-3">
+      <!-- 1. الإحرام - شخص واقف بملابس الإحرام -->
+      <div class="step-line reveal flex gap-6 pb-8" data-reveal>
+        <div class="w-14 h-14 shrink-0 rounded-full navy-card flex items-center justify-center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6">
+            <circle cx="12" cy="5" r="2.5"/>
+            <path d="M8 21v-5a4 4 0 0 1 8 0v5"/>
+            <path d="M6 12l2-2 4-1 4 1 2 2"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-1">الإحرام</h3>
+          <p class="text-[var(--text-dark)]/70 leading-loose">الاغتسال ولبس ملابس الإحرام من الميقات، مع نية العمرة والتلبية.</p>
+        </div>
+      </div>
+      <!-- 2. الطواف - كعبة مع أسهم دائرية -->
+      <div class="step-line reveal flex gap-6 pb-8" data-reveal>
+        <div class="w-14 h-14 shrink-0 rounded-full navy-card flex items-center justify-center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6">
+            <rect x="8" y="8" width="8" height="8" rx="1"/>
+            <path d="M4 12h2M18 12h2M12 4v2M12 18v2"/>
+            <circle cx="12" cy="12" r="1.5" fill="#E8C766"/>
+            <path d="M19 7l-3 3M5 17l3-3M5 7l3 3M19 17l-3-3" opacity="0.6"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-1">الطواف بالبيت العتيق</h3>
+          <p class="text-[var(--text-dark)]/70 leading-loose">الطواف حول الكعبة المشرفة سبعة أشواط، بدءًا من الحجر الأسود.</p>
+        </div>
+      </div>
+      <!-- 3. السعي - جبلان ومسار -->
+      <div class="step-line reveal flex gap-6 pb-8" data-reveal>
+        <div class="w-14 h-14 shrink-0 rounded-full navy-card flex items-center justify-center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6">
+            <path d="M4 18l4-8 4 8 4-8 4 8" stroke-linejoin="round"/>
+            <path d="M4 20h16" stroke-width="1.2"/>
+            <circle cx="12" cy="10" r="1" fill="#E8C766"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-1">السعي بين الصفا والمروة</h3>
+          <p class="text-[var(--text-dark)]/70 leading-loose">السعي سبعة أشواط بين جبلي الصفا والمروة اقتداءً بالسيدة هاجر عليها السلام.</p>
+        </div>
+      </div>
+      <!-- 4. الحلق - مقص يقطع شعر -->
+      <div class="step-line reveal flex gap-6" data-reveal>
+        <div class="w-14 h-14 shrink-0 rounded-full navy-card flex items-center justify-center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6">
+            <path d="M6 6l12 12M6 18l12-12"/>
+            <circle cx="4" cy="4" r="2" fill="none"/>
+            <circle cx="20" cy="20" r="2" fill="none"/>
+            <path d="M10 4c2 1 3 3 3 5" stroke-width="1.2"/>
+            <path d="M14 4c2 1 3 3 3 5" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-lg text-[var(--navy-deep)] mb-1">الحلق أو التقصير</h3>
+          <p class="text-[var(--text-dark)]/70 leading-loose">حلق الشعر أو تقصيره، وبه تتم العمرة ويحل المعتمر من إحرامه، تقبّل الله منكم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== مناسك الحج (أيقونات معبرة جديدة) ===================== -->
+<section id="hajj" class="py-24 navy-card islamic-pattern">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold-light)] font-bold tracking-widest text-sm mb-3">ركن من أركان الإسلام</p>
+      <h2 class="font-amiri text-4xl font-bold text-white">مناسك الحج</h2>
+      <div class="gold-divider w-28 mx-auto mt-5"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <!-- 1. منى - خيمة -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M4 20l8-12 8 12"/><rect x="6" y="16" width="12" height="4"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">١. الإحرام والتوجه إلى منى</h3>
+          <p class="text-white/80 text-sm leading-loose">الإحرام بنية الحج، ثم التوجه إلى منى في اليوم الثامن من ذي الحجة.</p>
+        </div>
+      </div>
+      <!-- 2. عرفة - جبل + شخص واقف -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M4 16l8-10 8 10"/><circle cx="12" cy="8" r="1.5"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">٢. الوقوف بعرفة</h3>
+          <p class="text-white/80 text-sm leading-loose">ركن الحج الأعظم، الوقوف بصعيد عرفات من الزوال حتى غروب الشمس.</p>
+        </div>
+      </div>
+      <!-- 3. مزدلفة - حصيات / نجوم -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">٣. المبيت بمزدلفة</h3>
+          <p class="text-white/80 text-sm leading-loose">المبيت بمزدلفة وجمع الحصى استعدادًا لرمي الجمرات.</p>
+        </div>
+      </div>
+      <!-- 4. رمي الجمرات - يد ترمي حصى -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M16 4c-3 0-5 2-5 5s2 5 5 5 5-2 5-5-2-5-5-5z"/><path d="M16 9l-2-2" stroke-width="2"/><circle cx="6" cy="13" r="1.5"/><circle cx="8" cy="16" r="1.5"/><circle cx="10" cy="19" r="1.5"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">٤. رمي الجمرات</h3>
+          <p class="text-white/80 text-sm leading-loose">رمي جمرة العقبة يوم النحر، ثم الجمرات الثلاث في أيام التشريق.</p>
+        </div>
+      </div>
+      <!-- 5. طواف الإفاضة - كعبة -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M3 12h2M19 12h2M12 3v2M12 19v2"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">٥. طواف الإفاضة والسعي</h3>
+          <p class="text-white/80 text-sm leading-loose">طواف الإفاضة حول الكعبة المشرفة، والسعي بين الصفا والمروة لمن لم يسعَ.</p>
+        </div>
+      </div>
+      <!-- 6. طواف الوداع - كعبة مع سهم خروج -->
+      <div class="reveal bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-7 flex gap-4 items-start" data-reveal>
+        <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center text-[var(--gold-light)] font-bold font-amiri text-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><rect x="8" y="8" width="8" height="8" rx="1"/><path d="M3 12h2M19 12h2M12 3v2M12 19v2"/><path d="M21 3l-4 4M21 7l-4-4"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-[var(--gold-light)] mb-1">٦. طواف الوداع</h3>
+          <p class="text-white/80 text-sm leading-loose">آخر عهد الحاج بالبيت الحرام قبل مغادرة مكة المكرمة، تقبّل الله حجكم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== قسم النشيد / الفيديو ===================== -->
+<!-- ===================== قسم النشيد (بديل الفيديو الممنوع تضمينه) ===================== -->
+<section id="nasheed" class="py-24 bg-white pattern-faint">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <p class="text-[var(--gold)] font-bold tracking-widest text-sm mb-3">استمعوا معنا</p>
+    <h2 class="font-amiri text-4xl font-bold text-[var(--navy-deep)] mb-3">نشيد ضيوف الرحمن</h2>
+    <div class="gold-divider-star gold-divider w-28 mx-auto mt-5 mb-12"></div>
+
+    <!-- بطاقة الفيديو البديلة -->
+    <div class="reveal rounded-2xl overflow-hidden mx-auto max-w-2xl shadow-2xl" data-reveal>
+      <div class="relative group cursor-pointer" onclick="window.open('https://youtu.be/cQPh8yq6kqk', '_blank')">
+        <!-- صورة مصغرة من يوتيوب -->
+        <img 
+          src="https://img.youtube.com/vi/cQPh8yq6kqk/maxresdefault.jpg" 
+          alt="نشيد ضيوف الرحمن"
+          class="w-full h-auto aspect-video object-cover"
+          onerror="this.src='https://img.youtube.com/vi/cQPh8yq6kqk/hqdefault.jpg'"
+        >
+        
+        <!-- طبقة الظل الداكن فوق الصورة -->
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
+          <!-- زر التشغيل الدائري -->
+          <div class="bg-[var(--gold)] rounded-full p-5 shadow-2xl group-hover:scale-110 transition-all duration-300 group-hover:shadow-[var(--gold)]/50">
+            <svg class="w-10 h-10 text-[var(--navy-deep)] mr-1" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+      <!-- تذييل توضيحي أسفل الصورة -->
+      <div class="bg-[var(--navy-deep)] p-4 text-center">
+        <p class="text-white/80 text-sm">
+          <span class="text-[var(--gold-light)]">⏵</span> اضغط على الصورة لمشاهدة النشيد على يوتيوب 
+          <span class="text-[var(--gold-light)]">⏴</span>
+        </p>
+      </div>
+    </div>
+    
+    <p class="text-[var(--text-dark)]/50 text-sm mt-6">  الفيديو غير متاح للتضمين داخل الصفحة، لكن يمكنكم مشاهدته بضغطة واحدة على الرابط أعلاه.</p>
+  </div>
+</section>
+
+<!-- ===================== تواصل معنا ===================== -->
+<section id="contact" class="py-24 navy-card islamic-pattern">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal" data-reveal>
+      <p class="text-[var(--gold-light)] font-bold tracking-widest text-sm mb-3">نسعد بخدمتكم</p>
+      <h2 class="font-amiri text-4xl font-bold text-white">تواصلوا معنا</h2>
+      <div class="gold-divider w-28 mx-auto mt-5"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+
+      <div class="reveal space-y-5" data-reveal>
+
+        <div class="bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-6 flex items-center gap-5">
+          <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.95.36 1.88.68 2.78a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.83.55 2.78.68A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="flex flex-col gap-1 text-right">
+            <span class="text-white/70 text-xs">أرقام التواصل</span>
+            <div class="flex flex-wrap gap-x-5 gap-y-1">
+              <a href="tel:0944564325" class="phone-link text-sm" dir="ltr">0944564325</a>
+              <a href="tel:0945533218" class="phone-link text-sm" dir="ltr">0945533218</a>
+              <a href="tel:0946001099" class="phone-link text-sm" dir="ltr">0946001099</a>
+              <a href="tel:0928764117" class="phone-link text-sm" dir="ltr">0928764117</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-6 flex items-center gap-5">
+          <div class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.6"><path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.3"/></svg>
+          </div>
+          <div class="text-right">
+            <span class="block text-white/70 text-xs mb-1">عنوان الشركة</span>
+            <span class="block text-white">عنوان الشركة —  شارع القضائية _اجدابيا   </span>
+          </div>
+        </div>
+
+        <div class="bg-white/5 border border-[rgba(201,162,39,.25)] rounded-2xl p-6 flex items-center gap-5">
+          <a href="https://www.facebook.com/Emgateef/" target="_blank" rel="noopener" class="w-12 h-12 shrink-0 rounded-full icon-badge flex items-center justify-center hover:bg-[var(--gold)]/10 transition">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#E8C766"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.06 5.66 21.2 10.44 22v-7.03H7.9v-2.91h2.54V9.84c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.91h-2.33V22C18.34 21.2 22 17.06 22 12.06z"/></svg>
+          </a>
+          <div class="text-right">
+            <span class="block text-white/70 text-xs mb-1">صفحتنا على فيسبوك</span>
+            <span class="block text-[var(--gold-light)] text-sm">اضغطوا على الأيقونة للانتقال مباشرة إلى صفحتنا</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-gradient-to-b from-[var(--gold-soft)]/10 to-transparent border border-[var(--gold)] rounded-3xl p-9 text-center" data-reveal>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.3" class="mx-auto mb-5"><path d="M12 2L14.2 8.6L21 9.3L15.8 13.6L17.5 20.3L12 16.6L6.5 20.3L8.2 13.6L3 9.3L9.8 8.6L12 2Z"/></svg>
+        <p class="font-amiri text-2xl text-[var(--gold-light)] mb-4">نحن بعون الله نرعاكم</p>
+        <p class="text-white/80 leading-loose mb-6">
+          تواصلوا معنا عبر الهاتف لمعرفة الباقات المتاحة والأسعار المناسبة لكم، وفريقنا جاهز للإجابة على جميع استفساراتكم.
+        </p>
+        <a href="tel:0944564325" class="gold-btn inline-block rounded-full px-8 py-3 text-sm">اتصلوا بنا الآن</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== الفوتر ===================== -->
+<footer class="bg-[var(--navy-deep)] border-t border-[rgba(201,162,39,.2)] pt-14 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col items-center text-center gap-4">
+      <img src="123.jpg" alt="شعار شركة امقيطيف" class="h-16 w-auto">
+      <p class="font-amiri text-2xl text-[var(--gold-light)] font-bold">شركة امقيطيف</p>
+      <p class="text-white/70 text-sm">التزام ـ دقة ـ في المواعيد &nbsp;|&nbsp; نحن بعون الله نرعاكم</p>
+
+      <nav class="flex flex-wrap justify-center gap-6 text-white/80 text-sm mt-2">
+        <a href="#home" class="hover:text-[var(--gold-light)]">الرئيسية</a>
+        <a href="#services" class="hover:text-[var(--gold-light)]">خدماتنا</a>
+        <a href="#about" class="hover:text-[var(--gold-light)]">نبذة عنا</a>
+        <a href="#umrah" class="hover:text-[var(--gold-light)]">مناسك العمرة</a>
+        <a href="#hajj" class="hover:text-[var(--gold-light)]">مناسك الحج</a>
+        <a href="#contact" class="hover:text-[var(--gold-light)]">تواصل معنا</a>
+      </nav>
+
+      <div class="gold-divider w-full max-w-md mt-6"></div>
+      <p class="text-white/50 text-xs mt-4">© 2026 شركة امقيطيف — جميع الحقوق محفوظة</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== تبديل الوضع الليلي/النهاري =====
+  const themeToggle = document.getElementById('themeToggle');
+  const body = document.body;
+
+  // التحقق من التفضيل المخزن
+  if (localStorage.getItem('theme') === 'dark') {
+    body.classList.add('dark-mode');
+  }
+
+  themeToggle.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    if (body.classList.contains('dark-mode')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  });
+
+  // ===== قائمة الجوال =====
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const iconOpen = document.getElementById('menuIconOpen');
+  const iconClose = document.getElementById('menuIconClose');
+
+  function closeMobileMenu(){
+    mobileMenu.style.maxHeight = '0px';
+    iconOpen.classList.remove('hidden');
+    iconClose.classList.add('hidden');
+  }
+
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.style.maxHeight && mobileMenu.style.maxHeight !== '0px';
+    if(isOpen){
+      closeMobileMenu();
+    }else{
+      mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
+      iconOpen.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+    }
+  });
+
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', closeMobileMenu);
+  });
+
+  // ===== ظل الهيدر =====
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    if(window.scrollY > 30){
+      header.classList.add('shadow-2xl');
+    }else{
+      header.classList.remove('shadow-2xl');
+    }
+  });
+
+  // ===== تأثير الظهور التدريجي =====
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
